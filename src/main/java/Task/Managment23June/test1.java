@@ -6,4 +6,5 @@ public class test1 {
     int id;
     String name;
     BigInteger salary;
+    String age;
 }
